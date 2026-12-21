@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academia Tech — aprenda tecnologia no seu ritmo.">
+  <title>Academia Tech | Aprenda tecnologia</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">A</span> Academia<span>Tech</span></a>
+    <nav><a href="#cursos">Cursos</a><a href="#painel">Meu painel</a></nav>
+    <button class="btn btn-small" id="loginOpen">Entrar</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">SEU FUTURO COMEÇA AQUI</p>
+        <h1>Aprenda tecnologia.<br><em>Transforme seu futuro.</em></h1>
+        <p class="hero-text">Cursos práticos, aulas organizadas e desafios para desenvolver habilidades que fazem a diferença.</p>
+        <a class="btn" href="#cursos">Explorar cursos <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-label="Ilustração tecnológica decorativa"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="code-card"><span> &lt;/&gt; </span><b>CRIAR</b><small>APRENDER · EVOLUIR</small></div></div>
+    </section>
+    <section class="stats"><div><strong>03</strong><span>Trilhas de aprendizagem</span></div><div><strong>15+</strong><span>Aulas e atividades</span></div><div><strong>100%</strong><span>No seu ritmo</span></div></section>
+    <section class="section" id="cursos">
+      <div class="section-heading"><div><p class="eyebrow">APRENDA NA PRÁTICA</p><h2>Cursos em destaque</h2></div><span class="muted">Escolha sua próxima habilidade</span></div>
+      <div class="course-grid" id="courseGrid"></div>
+    </section>
+    <section class="dashboard section" id="painel">
+      <div class="section-heading"><div><p class="eyebrow">SUA JORNADA</p><h2>Painel do aluno</h2></div><span class="muted" id="welcome">Entre para acompanhar seu progresso</span></div>
+      <div class="panel-grid"><div class="panel-card"><span class="panel-icon">◷</span><h3>Continue aprendendo</h3><p id="progressText">Seu progresso aparecerá aqui quando você iniciar uma aula.</p><div class="progress"><span id="progressBar"></span></div></div><div class="panel-card"><span class="panel-icon">✦</span><h3>Suas conquistas</h3><p id="achievementText">Complete aulas e atividades para conquistar certificados.</p><button class="btn btn-outline" id="certificateBtn">Ver certificados</button></div></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">A</span> Academia<span>Tech</span></a><p>Conhecimento que conecta você ao futuro.</p><small>© 2026 Academia Tech. Projeto demonstrativo.</small></footer>
+  <dialog id="loginDialog"><form method="dialog" id="loginForm"><button class="close" aria-label="Fechar">×</button><p class="eyebrow">BEM-VINDO(A) DE VOLTA</p><h2>Acesse sua conta</h2><label>Seu nome<input id="studentName" required placeholder="Digite seu nome"></label><label>E-mail<input id="studentEmail" type="email" required placeholder="voce@email.com"></label><button class="btn" type="submit">Entrar na plataforma</button><p class="fine">Demonstração: este acesso não usa autenticação real.</p></form></dialog>
+  <dialog id="classDialog"><div class="class-content"><button class="close" id="classClose" aria-label="Fechar">×</button><p class="eyebrow">SALA DE AULA</p><h2 id="classTitle"></h2><p id="classDescription"></p><div id="lessonList" class="lesson-list"></div><button class="btn" id="completeCourse">Concluir curso</button></div></dialog>
+  <dialog id="certificateDialog"><div class="class-content"><button class="close" id="certificateClose" aria-label="Fechar">×</button><p class="eyebrow">SUAS CONQUISTAS</p><h2>Certificados</h2><div id="certificateList"></div><p class="fine">Os certificados desta demonstração são ilustrativos.</p></div></dialog>
+</body>
+</html>
